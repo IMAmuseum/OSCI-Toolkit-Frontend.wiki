@@ -1,5 +1,6 @@
 **Quicklinks**
 
 * [[Home]]
+* [[JS Build]]
 * [[Code Documentation]]
  * [[Event Flow]]
