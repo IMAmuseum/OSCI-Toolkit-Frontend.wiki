@@ -11,22 +11,22 @@ TODO
 TODO
 
 ### OsciTk.views.Figures
-Handles interactions with the figure browser
+Handles interactions with the figure browser.
 
 ### OsciTk.views.Font
-Handles font interactions
+Handles font interactions.
 
 ### OsciTk.views.Footnotes
-Handles the layoutComplete event and adds qtips
+Handles the layoutComplete event and adds qtips.
 
 ### OsciTk.views.InlineNotes
 TODO
 
 ### OsciTk.views.MultiColumnFigureImage
-Renders images in multi-column views
+Renders images in multi-column views.
 
 ### OsciTk.views.MultiColumnFigureLayeredImage
-Renders layered images in multi-column views
+Renders layered images in multi-column views.
 
 ### OsciTk.views.MultiColumnFigure
 TODO
@@ -44,7 +44,16 @@ TODO
 TODO
 
 ### OsciTk.views.Page
-TODO
+Renders a page
+
+* Methods
+  * addContent(content)
+  * processingComplete()
+  * removeAllContent()  
+  * bool containsElementId(id)  
+  * bool hasContent()
+  * bool isPageComplete()
+  
 
 ### OsciTk.views.ParagraphControls
 TODO
@@ -62,13 +71,24 @@ TODO
 TODO
 
 ### OsciTk.views.Title
-TODO
+Handles the packageLoaded event to extract the publication title. Handles clicks on the title to navigate to the beginning of the publication.
+
+* Events
+  * navigate { identifier: 'start' }
 
 ### OsciTk.views.Toc
-TODO
+Handles the currentNavigationItemChanged event and updates the table of contents. Uses the router to navigate when an item is clicked.
+
 
 ### OsciTk.views.ToolbarItem
 TODO
 
 ### OsciTk.views.Toolbar
-TODO
+Handles the packageLoaded event to add the publication title to the toolbar. Populates the toolbar based on settings in app.config.toolbarItems. 
+
+* Methods
+  * setActiveToolbarItemView(view) 
+  * toggleContentView()
+  * contentOpen()
+  * updateHeight()
+  * contentClose()
