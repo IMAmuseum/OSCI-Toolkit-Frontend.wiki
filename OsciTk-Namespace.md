@@ -7,5 +7,7 @@ The OSCI Toolkit defines the OsciTk namespace, which defines core classes and en
 
 ### Objects defined in the OsciTk namespace:
 * OsciTk.router
+ * Events:
+  * routedToSection { section_id, identifier }   
 * OsciTk.templateManager
 
