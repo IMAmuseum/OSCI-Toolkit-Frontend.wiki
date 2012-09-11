@@ -1,7 +1,6 @@
-
 ### Global app object
 
-The toolkit defines a global app object, which contains instances of views, models, and connections as well as other objects that are accessed throughout the toolkit codebase:
+The toolkit defines a global app object, which contains instances of views, models, and collections as well as other objects that are accessed throughout the toolkit codebase:
 
     {
         dispatcher : <assigned in bootstrap>,
