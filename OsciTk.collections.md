@@ -3,12 +3,12 @@
 ### OsciTk.collections.Figures
 Handles the figuresAvailable event and populates Figure models from markup.
 * Events
-  * figuresLoaded { __Figures__ }
+  * figuresLoaded { _Figures_ }
 
 ### OsciTk.collections.Footnotes
 Handles the footnotesAvailable event and populates Footnote models from markup.
 * Events
-  * footnotesLoaded { __Footnotes__ }
+  * footnotesLoaded { _Footnotes_ }
 
 ### OsciTk.collections.NavigationItems
 ### OsciTk.collections.Notes
