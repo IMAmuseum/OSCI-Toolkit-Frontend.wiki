@@ -9,6 +9,3 @@ The OSCI Toolkit defines the OsciTk namespace, which defines core classes and en
 * OsciTk.router
 * OsciTk.templateManager
 
-### Functions defined in the namespace:
-* bootstrap - initializes components (can be overridden for customization)
-* run - starts the event chain
