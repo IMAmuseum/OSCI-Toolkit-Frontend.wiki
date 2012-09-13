@@ -5,7 +5,15 @@
 ### OsciTk.Footnote
 ### OsciTk.NavigationItem
 ### OsciTk.Note
+
 ### OsciTk.Package
+Represents data in the package document
+<a name='package_loaded'/>
+* Methods
+ * getTitle()
+* Triggers
+ * packageLoaded { _OsciTk.Package_ }
+
 ### OsciTk.Page
 ### OsciTk.SearchResult
 ### OsciTk.Section
