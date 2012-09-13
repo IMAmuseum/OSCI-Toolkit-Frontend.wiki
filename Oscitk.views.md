@@ -38,7 +38,18 @@ TODO
 TODO
 
 ### OsciTk.views.Navigation
-TODO
+* Handles the layoutComplete event, navigates to the appropriate page, and renders the navigation UI
+* Handles the pageChanged event by updating the navigation UI
+* Handles the routedToSection event by navigating to the appropriate section
+
+* Methods
+ * getCurrentNavigationItem()
+ * setCurrentNavigationItem(section_id)
+ * update()
+
+* Triggers
+ * currentNavigationItemChanged { _NavigationItem_ }
+ * navigate
 
 ### OsciTk.views.Notes
 TODO
