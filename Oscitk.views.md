@@ -110,7 +110,7 @@ Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/w
 
 <a id='toc'></a>
 ### OsciTk.views.Toc
-Handles the currentNavigationItemChanged event and updates the table of contents. Uses the router to navigate when an item is clicked.
+Handles the [currentNavigationItemChanged](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/Oscitk.views#navigation) event and updates the table of contents. Uses the router to navigate when an item is clicked.
 
 <a id='toolbaritem'></a>
 ### OsciTk.views.ToolbarItem
