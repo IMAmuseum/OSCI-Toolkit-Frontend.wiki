@@ -1,11 +1,11 @@
 ### OsciTk.collections.BaseCollection
+<a id="basecollection"></a>
 
 ### OsciTk.collections.Figures
+<a id="figures"></a>
 Handles the figuresAvailable event and populates Figure models from markup.
-<a id="figures_loaded"></a>
 * Triggers
   * figuresLoaded { _Figures_ }
-
 
 ### OsciTk.collections.Footnotes
 Handles the footnotesAvailable event and populates Footnote models from markup.
