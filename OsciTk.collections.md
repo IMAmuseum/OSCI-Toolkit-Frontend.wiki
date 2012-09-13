@@ -3,23 +3,23 @@
 ### OsciTk.collections.Figures
 Handles the figuresAvailable event and populates Figure models from markup.
 <a id="figures_loaded"></a>
-* Events
+* Triggers
   * figuresLoaded { _Figures_ }
 
 
 ### OsciTk.collections.Footnotes
 Handles the footnotesAvailable event and populates Footnote models from markup.
-* Events
+* Triggers
   * footnotesLoaded { _Footnotes_ }
 
 ### OsciTk.collections.NavigationItems
 Handles the packageLoaded event and parses items from the navigation document.
-* Events
+* Triggers
   * navigationLoaded { _NavigationItems_ }
 
 ### OsciTk.collections.Notes
 Handles the currentNavigationItemChanged event and loads notes for the appropriate section.
-* Events
+* Triggers
   * notesLoaded { _Notes_ }
 
 ### OsciTk.collections.Pages
