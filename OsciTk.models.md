@@ -8,7 +8,7 @@
 
 ### OsciTk.Package
 Represents data in the package document
-<a name='package_loaded'/>
+<a id='package_loaded'></a>
 * Methods
  * getTitle()
 * Triggers
