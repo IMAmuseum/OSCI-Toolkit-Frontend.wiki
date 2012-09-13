@@ -13,7 +13,7 @@ Handles the footnotesAvailable event and populates Footnote models from markup.
   * footnotesLoaded { _Footnotes_ }
 
 ### OsciTk.collections.NavigationItems
-Handles the packageLoaded event and parses items from the navigation document.
+Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-package_loaded) event and parses items from the navigation document.
 * Triggers
   * navigationLoaded { _NavigationItems_ }
 
