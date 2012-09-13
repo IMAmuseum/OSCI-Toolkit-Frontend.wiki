@@ -71,7 +71,7 @@ TODO
 TODO
 
 ### OsciTk.views.Title
-Handles the packageLoaded event to extract the publication title. Handles clicks on the title to navigate to the beginning of the publication.
+Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-package) event to extract the publication title. Handles clicks on the title to navigate to the beginning of the publication.
 
 * Events
   * navigate { identifier: 'start' }
@@ -84,7 +84,7 @@ Handles the currentNavigationItemChanged event and updates the table of contents
 TODO
 
 ### OsciTk.views.Toolbar
-Handles the packageLoaded event to add the publication title to the toolbar. Populates the toolbar based on settings in app.config.toolbarItems. 
+Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-package) event to add the publication title to the toolbar. Populates the toolbar based on settings in app.config.toolbarItems. 
 
 * Methods
   * setActiveToolbarItemView(view) 
