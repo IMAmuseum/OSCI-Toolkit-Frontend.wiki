@@ -1,5 +1,8 @@
 Welcome to the OSCI-Toolkit-Frontend wiki!
 
+This documentation describes how to use the various components of the OSCI Toolkit Frontend. This toolkit takes ePub 3 content and displays it in a responsive multi-column layout with interactive figures.
+
+[[img/collage.png]]
 
 ### Helpful resources for developers:
 
