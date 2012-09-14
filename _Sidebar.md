@@ -1,4 +1,4 @@
-**Quicklinks**
+**Table of Contents**
 
 * [[Home]]
 * [[JS Build]]
@@ -9,3 +9,10 @@
       * [[OsciTk.collections]]
       * [[OsciTk.models]]
       * [[OsciTk.views]]
+      
+---
+
+**Other Links**
+
+* [[OSCI Toolkit|http://oscitoolkit.org]]
+* [[OSCI Toolkit Authoring Tools|https://github.com/IMAmuseum/OSCI-Toolkit]]
