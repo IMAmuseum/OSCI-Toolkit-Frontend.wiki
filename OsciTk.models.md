@@ -22,7 +22,7 @@ Represents data in the package document
 Represents a section and serves as a container for page content.
 
 * Methods
- * loadContent()
+ * loadContent() - normally called by a [SectionView](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.views#wiki-section)
  * removeAllPages()
 * Triggers
  * figuresAvailable { _OsciTk.Figures_ }
