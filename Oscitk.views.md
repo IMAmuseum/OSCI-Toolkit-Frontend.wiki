@@ -52,9 +52,9 @@ TODO
 
 <a id='navigation'></a>
 ### OsciTk.views.Navigation
-* Handles the layoutComplete event, navigates to the appropriate page, and renders the navigation UI
-* Handles the pageChanged event by updating the navigation UI
-* Handles the routedToSection event by navigating to the appropriate section
+* Handles the [layoutComplete](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.views#wiki-section) event, navigates to the appropriate page, and renders the navigation UI
+* Handles the [pageChanged](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.views#wiki-multicolumnsection) event by updating the navigation UI
+* Handles the [routedToSection](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk-Namespace#wiki-router) event by navigating to the appropriate section
 
 * Methods
  * getCurrentNavigationItem()
