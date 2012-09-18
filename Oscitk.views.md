@@ -99,7 +99,17 @@ TODO
 
 <a id='section'></a>
 ### OsciTk.views.Section
-TODO
+
+Handles [currentNavigationItemChanged](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.viewss#wiki-navigation) by loading content for the current section and setting the active section model. Manages the display of section content.
+
+* Methods
+ * getCurrentPageView()
+ * getPageForParagraphId(id)
+ * getPageForElementId(id)
+ * getPageForProcessing(id, newTarget)
+* Triggers
+ * layoutStart
+ * layoutComplete
 
 <a id='title'></a>
 ### OsciTk.views.Title
