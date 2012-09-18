@@ -3,13 +3,13 @@
 
 <a id="figures"></a>
 ### OsciTk.collections.Figures
-Handles the figuresAvailable event and populates Figure models from markup.
+Handles the [figuresAvailable](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-section) event and populates Figure models from markup.
 * Triggers
   * figuresLoaded { _Figures_ }
 
 <a id="footnotes"></a>
 ### OsciTk.collections.Footnotes
-Handles the footnotesAvailable event and populates Footnote models from markup.
+Handles the [footnotesAvailable](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-section) event and populates Footnote models from markup.
 * Triggers
   * footnotesLoaded { _Footnotes_ }
 
@@ -21,7 +21,7 @@ Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/w
 
 <a id="notes"></a>
 ### OsciTk.collections.Notes
-Handles the currentNavigationItemChanged event and loads notes for the appropriate section.
+Handles the [currentNavigationItemChanged](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.views#wiki-navigation) event and loads notes for the appropriate section.
 * Triggers
   * notesLoaded { _Notes_ }
 
