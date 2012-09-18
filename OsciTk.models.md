@@ -16,4 +16,15 @@ Represents data in the package document
 
 ### OsciTk.Page
 ### OsciTk.SearchResult
+
 ### OsciTk.Section
+
+Serves as a container for page content.
+
+* Methods
+ * loadContent()
+ * removeAllPages()
+* Triggers
+ * figuresAvailable { _OsciTk.Figures_ }
+ * footnotesAvailable { _OsciTk.Footnotes_ }
+ * sectionLoaded { _OsciTk.Section_ }
