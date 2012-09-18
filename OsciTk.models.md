@@ -19,7 +19,7 @@ Represents data in the package document
 
 ### OsciTk.Section
 
-Serves as a container for page content.
+Represents a section and serves as a container for page content.
 
 * Methods
  * loadContent()
