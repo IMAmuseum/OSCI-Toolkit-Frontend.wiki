@@ -12,4 +12,7 @@ This is a little guide to help developers follow the events that are triggered w
   * Triggers _layoutStart_
   * Triggers _layoutComplete_
    * **views.Footnotes** handles _layoutComplete_
-   * **views.Navigation** handles _layoutComplete_, triggers _navigate__
+   * **views.Navigation** handles _layoutComplete_, triggers _navigate_
+    * **views.MultiColumnSection** handles _navigate, triggers _pageChanged_
+     * **views.Navigation** handles _pageChanged_
+     * **views.Notes** handles _pageChanged_
