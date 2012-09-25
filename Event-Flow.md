@@ -9,6 +9,11 @@ This is a little guide to help developers follow the events that are triggered w
  * **views.Toc** handles _currentNavigationItemChanged_ and renders the table of contents
  * **views.Section** handles _currentNavigationItemChanged_
   * Creates a **models.Section** and calls loadContent
+   * loadContent triggers _footnotesAvailable_
+    * **collections.Footnotes** handles _footnotesAvailable_, triggers _footnotesLoaded_
+   * loadContent triggers _figuresAvailable_
+    * **collections.Figures** handles _figuresAvailable, triggers _figuresLoaded_
+   * loadContent triggers _sectionLoaded_
   * Triggers _layoutStart_
   * Triggers _layoutComplete_
    * **views.Footnotes** handles _layoutComplete_
