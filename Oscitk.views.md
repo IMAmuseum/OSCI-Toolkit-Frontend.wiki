@@ -15,7 +15,21 @@ Instantiates views into app.views based on the app configuration.
 
 <a id='baseview'></a>
 ### OsciTk.views.BaseView
-TODO
+Provides common functionality for OsciTk views
+* Methods
+ * addView(view, target) - Adds a sub-view. 
+  * view - The view to add.
+  * target - selector indicating which DOM element should contain the sub-view (optional).
+ * removeAllChildViews()
+ * removeView(view, close) - Removes a sub-view.
+  * view - The view to remove
+  * close - Optional flag indicating whether to call close() on the sub-view
+ * getChildViewById(id)
+ * getChildViewByIndex(index)
+ * getChildViewsByType(type)
+ * replaceView(view, target)
+ * changeModel(model)
+ * close() - Removes all child views, unbinds events, and closes the view.
 
 <a id='citation'></a>
 ### OsciTk.views.Citation
