@@ -1,6 +1,13 @@
 <a id='account'></a>
 ### OsciTk.views.Account
-TODO
+Handles interactions with a user's account
+* Methods
+ * login() - logs the user in via AJAX
+ * logout() - logs the user out via AJAX
+ * register() - attempts to register user via AJAX
+ * showRegistrationForm()
+ * showLoginForm()
+ * showProfile()
 
 <a id='app'></a>
 ### OsciTk.views.App
