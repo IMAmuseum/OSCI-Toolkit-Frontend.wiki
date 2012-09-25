@@ -12,7 +12,7 @@ This is a little guide to help developers follow the events that are triggered w
    * loadContent triggers _footnotesAvailable_
     * **collections.Footnotes** handles _footnotesAvailable_, triggers _footnotesLoaded_
    * loadContent triggers _figuresAvailable_
-    * **collections.Figures** handles _figuresAvailable, triggers _figuresLoaded_
+    * **collections.Figures** handles _figuresAvailable_, triggers _figuresLoaded_
    * loadContent triggers _sectionLoaded_
   * Triggers _layoutStart_
   * Triggers _layoutComplete_
