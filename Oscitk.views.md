@@ -112,19 +112,21 @@ Renders a page
   
 <a id='paragraphcontrols'></a>
 ### OsciTk.views.ParagraphControls
-TODO
+Handles the display of paragraph controls
 
 <a id='searchresults'></a>
 ### OsciTk.views.SearchResults
-TODO
+Handles the display of search results
 
 <a id='searchresult'></a>
 ### OsciTk.views.SearchResult
-TODO
+Handles the display of a search result
 
 <a id='search'></a>
 ### OsciTk.views.Search
-TODO
+Handles search interaction
+* Methods
+ * search() - invokes the search via an AJAX request to the configured search endpoint
 
 <a id='section'></a>
 ### OsciTk.views.Section
