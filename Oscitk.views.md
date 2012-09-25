@@ -155,7 +155,7 @@ Handles the [currentNavigationItemChanged](https://github.com/IMAmuseum/OSCI-Too
 
 <a id='toolbaritem'></a>
 ### OsciTk.views.ToolbarItem
-TODO
+Handles interaction with a toolbar item
 
 <a id='toolbar'></a>
 ### OsciTk.views.Toolbar
