@@ -74,7 +74,7 @@ Handles the display of pages in a multi-column section
 * Handles the windowResized event
 * Handles the navigate event
 * Triggers
- * navigate
+ * pageChanged
 
 <a id='navigation'></a>
 ### OsciTk.views.Navigation
@@ -89,11 +89,14 @@ Handles the display of pages in a multi-column section
 
 * Triggers
  * currentNavigationItemChanged { _NavigationItem_ }
- * navigate
+ * navigate 
 
 <a id='notes'></a>
 ### OsciTk.views.Notes
-TODO
+Handles interactions with notes
+* Triggers
+ * navigate { identifier: _id_ }
+ * toggleNoteDialog { contentId: _id_ }
 
 <a id='page'></a>
 ### OsciTk.views.Page
