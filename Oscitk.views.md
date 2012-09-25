@@ -33,7 +33,7 @@ Provides common functionality for OsciTk views
 
 <a id='citation'></a>
 ### OsciTk.views.Citation
-TODO
+* Handles the toggleCiteDialog event
 
 <a id='figures'></a>
 ### OsciTk.views.Figures
@@ -49,7 +49,8 @@ Handles the layoutComplete event and adds qtips.
 
 <a id='inlinenotes'></a>
 ### OsciTk.views.InlineNotes
-TODO
+* Handles the [toggleNoteDialog](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.views#wiki-notes) event
+* Handles the [notesLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.collections#wiki-notes) event
 
 <a id='multicolumnfigureimage'></a>
 ### OsciTk.views.MultiColumnFigureImage
@@ -61,15 +62,19 @@ Renders layered images in multi-column views.
 
 <a id='multicolumnfigure'></a>
 ### OsciTk.views.MultiColumnFigure
-TODO
+Handles display of multi-column figures
 
 <a id='multicolumnpage'></a>
 ### OsciTk.views.MultiColumnPage
-TODO
+Handles the layout of content on a multi-column page
 
 <a id='multicolumnsection'></a>
 ### OsciTk.views.MultiColumnSection
-TODO
+Handles the display of pages in a multi-column section
+* Handles the windowResized event
+* Handles the navigate event
+* Triggers
+ * navigate
 
 <a id='navigation'></a>
 ### OsciTk.views.Navigation
