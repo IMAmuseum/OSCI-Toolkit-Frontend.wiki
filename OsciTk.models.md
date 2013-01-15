@@ -24,6 +24,10 @@ Represents an item in a navigational structure
 ### OsciTk.Note
 Represents a note, handling CRUD operations
 
+<a id='glossary-term'></a>
+### OsciTk.GlossaryTerm
+Represents a glossary term
+
 <a id='package'></a>
 ### OsciTk.Package
 Represents data in the package document
