@@ -65,18 +65,18 @@ OsciTk.templates['title'] = OsciTk.templateManager.get("my-custom-title-template
 
 ##Using Events to extend the toolkit
 
-To allow the OSCI Toolkit components to communicate between each other an event system was implemented. ([[see here for more info|Event-Flow]]) The event system is built using Backbones event system and all events are routed through app.dispatcher.
+To allow the OSCI Toolkit components to communicate between each other an event system was implemented. ([[see here for more info|Event-Flow]]) The event system is built using Backbones event system and all events are routed through Backbone.
 
 To add additional events to the system use the following:
 
 ```javascript
-app.dispatcher.trigger("my new custom event");
+Backbone.trigger("my new custom event");
 ```
 
 To listen for events use the following:
 
 ```javascript
-app.dispatcher.on("my new custom event", function() {
+this.listenTo(Backbone, "my new custom event", function() {
 	"do something here"
 });
 ```
