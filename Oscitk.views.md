@@ -98,6 +98,14 @@ Handles interactions with notes
  * navigate { identifier: _id_ }
  * toggleNoteDialog { contentId: _id_ }
 
+<a id='glossary'></a>
+### OsciTk.views.Glossary
+Handles glossary drawer
+
+<a id='glossary-tooltip'></a>
+### OsciTk.views.GlossaryTooltip
+Handles glossary tooltips
+
 <a id='page'></a>
 ### OsciTk.views.Page
 Renders a page
