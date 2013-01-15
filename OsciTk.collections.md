@@ -13,6 +13,12 @@ Handles the [footnotesAvailable](https://github.com/IMAmuseum/OSCI-Toolkit-Front
 * Triggers
   * footnotesLoaded { _Footnotes_ }
 
+<a id="glossary-terms"></a>
+### OsciTk.collections.GlossaryTerms
+Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-package) event and populates GlossaryTerm models from markup.
+* Triggers
+  * osci.glossary.loaded { _GlossaryTerms_ }
+
 <a id="navigationitems"></a>
 ### OsciTk.collections.NavigationItems
 Handles the [packageLoaded](https://github.com/IMAmuseum/OSCI-Toolkit-Frontend/wiki/OsciTk.models#wiki-package) event and parses items from the navigation document.
