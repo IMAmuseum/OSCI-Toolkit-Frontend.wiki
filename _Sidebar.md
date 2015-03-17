@@ -16,3 +16,4 @@
 
 * [[OSCI Toolkit|http://oscitoolkit.org]]
 * [[OSCI Toolkit Authoring Tools|https://github.com/IMAmuseum/OSCI-Toolkit]]
+* [[OSCI Toolkit Installer|https://github.com/IMAmuseum/OSCI-Toolkit-Installer]]
