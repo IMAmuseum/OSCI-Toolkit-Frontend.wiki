@@ -12,7 +12,7 @@ By default this command watches your javascript, scss, css and templates for cha
 
 To exit `livereload` hit `Ctrl + c`
 
-When you are finished with add `final` to your grunt command:
+When you are finished with your theme add `final` to the grunt command:
 
 ``` 
 grunt --theme='themeFolderName' final
