@@ -1,7 +1,7 @@
 Currently under-development in the "theme" branch
 ==
 
-The OSCI Toolkit now allows developers to create custom themes for the front end web app. 
+The OSCI Toolkit Frontend now allows developers to create custom themes. 
 
 To build custom themes or create distribution ready versions of edited existing themes you will need to have Node.js and Grunt installed on your system. Both of which will require running commands from the from your terminal. 
 
