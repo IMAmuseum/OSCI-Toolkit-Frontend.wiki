@@ -1,5 +1,6 @@
 Currently under-development in the "theme" branch
 --
+## JSON Features
 The `oscitk.json` file stores feature configuration data for each specific theme, allowing individual themes to have various feature sets.
 
 Example:
