@@ -3,7 +3,7 @@
 * [[Home]]
 * [[Extending the Toolkit]]
 * [[Themes]]
-   * [[Javascript Development Dependencies]]
+   * [[Javascript Dev Dependencies]]
    * [[Working with Grunt]]
 * [[Code Documentation]]
    * [[App Flow]]
