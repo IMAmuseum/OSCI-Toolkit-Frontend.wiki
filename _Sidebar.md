@@ -2,9 +2,10 @@
 
 * [[Home]]
 * [[Extending the Toolkit]]
-* [[Themes]]
-   * [[Javascript Dev Dependencies]]
+* [[Theme Development]]
+   * [[Javascript Dependencies]]
    * [[Working with Grunt]]
+   * [[Theme Features]]
 * [[Code Documentation]]
    * [[App Flow]]
    * [[OsciTk Namespace]]
