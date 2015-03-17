@@ -1,5 +1,5 @@
 Currently under-development in the "theme" branch
-==
+--
 
 The OSCI Toolkit Frontend now allows developers to create custom themes. 
 
