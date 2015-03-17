@@ -1,0 +1,1 @@
+Define your script and style tags as normal within your `index.html` file at the base of your theme. 
