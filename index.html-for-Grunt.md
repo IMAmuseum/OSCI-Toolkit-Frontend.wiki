@@ -12,4 +12,4 @@ The blocks are delimited by html comments that contain annotations for use by `g
 	<!-- endbuild -->
 ```
 
-Define your script and style tags as normal within your `index.html` file within these comments for grunt to minify them into your `dist/theme` directory. 
+Define your script and style tags as normal within your `index.html` file within these comments and `grunt` will know to move and optimize them to your final `dist\theme` directory. 
