@@ -1,7 +1,6 @@
 **Table of Contents**
 
 * [[Home]]
-* [[JS Build]]
 * [[Extending the Toolkit]]
 * [[Theming Setup]]
    * [[Working with Grunt]]
