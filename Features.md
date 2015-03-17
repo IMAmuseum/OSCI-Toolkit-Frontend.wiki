@@ -7,8 +7,8 @@ Example:
 {
 	"account": true,
 	"search": false,
-	"notes": false,
-	"citations": false,
+	"notes": true,
+	"citations": true,
 	"glossary": false,
 	"multicolumn": false,
 	"layeredImage": false,
