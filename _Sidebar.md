@@ -5,6 +5,7 @@
 * [[Theme Development]]
    * [[Javascript Dependencies]]
    * [[Working with Grunt]]
+   * [[index.html for Grunt]]
    * [[Theme Features]]
 * [[Code Documentation]]
    * [[App Flow]]
