@@ -1,5 +1,4 @@
-Currently under-development in the "theme" branch
-==
+### Currently under-development in the "theme" branch
 
 To build custom themes or create distribution ready versions of modified existing themes you will need to have Node.js and Grunt.js installed on your system. Both of which will require running commands from the from your terminal. 
 
