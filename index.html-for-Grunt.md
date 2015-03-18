@@ -1,5 +1,5 @@
-Currently under-development in the "theme" branch
---
+### Currently under-development in the "theme" branch
+
 The `index.html` uses [grunt-usemin](https://github.com/yeoman/grunt-usemin) to create blocks of scripts, stylesheets or other assests that are replaced within HTML files dynamically with optimized versions. 
 
 The blocks are delimited by html comments that contain annotations for use by `grunt-usemin`:
