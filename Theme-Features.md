@@ -16,7 +16,7 @@ Example:
 }
 ```
 
-Individual feature explanation:
+Individual features:
 * Account - requires using the Drupal authentication and the OSCI Toolkit users API
 * Search - requires solr and the OSCI Toolkit search API
 * Notes - allows readers to make paragraph level notes
