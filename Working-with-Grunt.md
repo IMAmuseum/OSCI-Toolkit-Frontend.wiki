@@ -1,5 +1,3 @@
-### Currently under-development in the "theme" branch
-
 Now you are ready to run `grunt` on your theme or the existing theme you are modifying:
 
 ``` 
